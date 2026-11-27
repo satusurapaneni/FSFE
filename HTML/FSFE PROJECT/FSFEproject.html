@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Page</title>
+
+    <style>
+        /* Page colors and fonts */
+        body {
+            margin: 0;
+            padding: 40px 20px;
+            font-family: Arial, sans-serif;
+            color: #26324a;
+            background-color: #eaf4ff;
+            background-image: radial-gradient(#b7d5f5 1.5px, transparent 1.5px);
+            background-size: 24px 24px;
+        }
+
+        /* Main content card */
+        .card {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 35px;
+            background-color: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(45, 75, 120, 0.15);
+        }
+
+        header {
+            padding: 25px;
+            text-align: center;
+            color: white;
+            background: linear-gradient(135deg, #5788f5, #8a63d2);
+            border-radius: 16px;
+        }
+
+        header h1 {
+            margin: 0 0 10px;
+            font-size: 2.2rem;
+        }
+
+        header p {
+            margin: 0;
+        }
+
+        section {
+            margin-top: 28px;
+        }
+
+        h2 {
+            color: #526ed3;
+        }
+
+        li {
+            margin: 10px 0;
+        }
+
+        footer {
+            margin-top: 30px;
+            padding-top: 18px;
+            text-align: center;
+            color: #64748b;
+            border-top: 1px solid #e3eaf3;
+        }
+
+        /* Adjust the card for smaller screens */
+        @media (max-width: 500px) {
+            body {
+                padding: 20px 12px;
+            }
+
+            .card {
+                padding: 20px;
+            }
+
+            header h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="card">
+        <header>
+            <h1>Hello, Friends!</h1>
+            <p>Welcome to my first web page</p>
+        </header>
+
+        <section>
+            <h2>About This Page</h2>
+            <p>
+                HTML is used to create the structure of web pages.
+                It lets us add headings, paragraphs, images, links, and lists.
+            </p>
+        </section>
+
+        <section>
+            <h2>What I Am Learning</h2>
+            <ul>
+                <li>How to write headings and paragraphs</li>
+                <li>How to organize information on a page</li>
+                <li>How HTML tags work</li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>Thanks for visiting my page!</p>
+        </footer>
+    </main>
+</body>
+</html>
+
